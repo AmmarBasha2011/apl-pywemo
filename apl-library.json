@@ -1,0 +1,20 @@
+{
+  "name": "pywemo",
+  "package": "pywemo",
+  "version": "1.0.0",
+  "title": "مكتبة pywemo للغة APL",
+  "description": "مكتبة pywemo للغة APL. كلمات عربية للغة APL تلف حزمة pywemo.",
+  "entry": "pywemo_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pywemo"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pywemo"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pywemo"
+}
